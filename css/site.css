@@ -23,38 +23,26 @@ nav a:hover{color:var(--ink)}
 nav a[aria-current=page]{color:var(--ink);border-bottom-color:var(--blue)}
 .page{padding-block:clamp(32px,5vw,56px)}
 .home{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:start}
-.photo{aspect-ratio:4/5;width:100%;object-fit:cover;border-radius:4px;background:var(--chip)}
+.photo{width:100%;height:auto;border-radius:4px;background:var(--chip)}
 h1{font-size:clamp(30px,4.4vw,38px)}
 .role{font-size:15px;margin:8px 0 18px;color:var(--mute)}
 .role b{color:var(--ink);font-weight:600}
 .bio p{margin:0 0 12px;max-width:66ch}
 .reach{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:18px;font-size:14px}
 .reach .mail{font-weight:600;color:var(--ink)}
-.copy{font:500 12.5px "Source Sans 3",system-ui,sans-serif;color:var(--ink);background:var(--chip);border:1px solid var(--rule);border-radius:3px;padding:4px 9px;min-height:30px;cursor:pointer;margin-left:6px}
 .reach .sep{width:1px;height:16px;background:var(--rule)}
-.more{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;padding-top:16px;border-top:1px solid var(--rule);font-size:14px;font-weight:500}
 h2{font-size:clamp(24px,3vw,28px);margin-bottom:6px}
 .sub{color:var(--mute);margin:0 0 20px;max-width:66ch}
-h3.group{font-size:13px;font-weight:600;color:var(--mute);margin:28px 0 0;padding-bottom:8px;border-bottom:1.5px solid var(--ink)}
-.papers{list-style:none;margin:0;padding:0;counter-reset:p}
-.paper{display:grid;grid-template-columns:32px minmax(0,1fr);gap:0 10px;padding:18px 0;border-bottom:1px solid var(--rule)}
-.paper::before{counter-increment:p;content:counter(p);font-size:16px;font-weight:600;color:var(--mute);line-height:1.35}
+.group{font-size:18px;font-weight:600;letter-spacing:0;margin:28px 0 0;padding-bottom:8px;border-bottom:1.5px solid var(--ink)}
+.papers{list-style:none;margin:0;padding:0}
+.paper{padding:18px 0;border-bottom:1px solid var(--rule)}
 .pt{font-size:17px;font-weight:600;line-height:1.35;margin:0}
 .by{margin:4px 0 0;color:var(--mute)}
 .by a{color:var(--mute)}
 .venue{margin:3px 0 0}
-.status{display:inline-block;font-size:12px;font-weight:600;color:var(--blue);border:1px solid currentColor;border-radius:3px;padding:0 7px;white-space:nowrap}
-.kw{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0 0;padding:0;list-style:none}
-.kw li{font-size:12.5px;background:var(--chip);border-radius:3px;padding:1px 8px}
-.media{margin:10px 0 0;font-size:13.5px}
-.media b{font-weight:600}
-.plinks{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:13.5px;font-weight:500}
-details{margin-top:6px;font-size:13.5px}
-summary{cursor:pointer;font-weight:500;min-height:30px;display:flex;align-items:center;gap:6px;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::before{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
-details[open] summary::before{transform:rotate(45deg)}
-details p{margin:4px 0 0;color:var(--mute);max-width:72ch}
+.venue i{font-style:italic}
+.note{margin:4px 0 0;font-size:13.5px;color:var(--mute)}
+.plinks{display:flex;flex-wrap:wrap;gap:4px 16px;margin:8px 0 0;font-size:13.5px;font-weight:500}
 .teach{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px 40px}
 .teach h3{font-size:13px;font-weight:600;color:var(--mute);padding-bottom:8px;border-bottom:1.5px solid var(--ink)}
 .teach ul{list-style:none;margin:0;padding:0}
@@ -66,4 +54,4 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 footer a{color:var(--mute)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::before{transition:none}}
 @media(max-width:720px){.home{grid-template-columns:minmax(0,190px) minmax(0,1fr)}}
-@media(max-width:600px){.home{display:flex;flex-direction:column;gap:16px}.intro{display:contents}.intro h1{order:1}.role{order:2;margin:-6px 0 0}.photo{order:3;max-width:220px}.bio{order:4}.reach{order:5;margin-top:0}.more{order:6}.paper{grid-template-columns:24px minmax(0,1fr)}nav{gap:0 16px}}
+@media(max-width:600px){.home{display:flex;flex-direction:column;gap:16px}.intro{display:contents}.intro h1{order:1}.role{order:2;margin:-6px 0 0}.photo{order:3;max-width:240px}.bio{order:4}.reach{order:5;margin-top:0}.paper{padding:18px 0;border-bottom:1px solid var(--rule)}nav{gap:0 16px}}

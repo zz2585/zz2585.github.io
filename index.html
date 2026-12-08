@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zitong Zeng</title>
-  <meta name="claude:search" content="The home page of an academic website for an assistant professor of accounting: a portrait, a short biography, email and profile links, and links to the research and teaching pages. Quiet editorial look on a warm paper-white ground with a single blue accent. Also known as a faculty homepage.">
+  <meta name="claude:search" content="The home page of an academic website for an assistant professor of accounting: a portrait, a short biography, email and profile links. Quiet editorial look on a warm paper-white ground with a single blue accent. Also known as a faculty homepage.">
   <meta name="description" content="Zitong Zeng, Assistant Professor of Accounting at Singapore Management University. Research on the real effects of financial reporting and disclosure.">
   <meta name="theme-color" content="#fffcf7">
 
@@ -53,45 +53,30 @@
 </header>
 <main id="main" class="page">
   <div class="wrap home">
-    <img class="photo" src="files/portrait_2026.jpg" width="720" height="899" alt="Zitong Zeng">
+    <img class="photo" src="files/portrait_2026.jpg" width="720" height="900" alt="Zitong Zeng">
     <div class="intro">
       <h1>Zitong Zeng</h1>
-      <p class="role"><b>Assistant Professor of Accounting</b><br>School of Accountancy, Singapore Management University</p>
+      <p class="role"><b>Assistant Professor of Accounting</b><br>School of Accountancy<br>Singapore Management University</p>
       <div class="bio">
         <p>My research investigates the real effects of financial reporting and disclosure on the product and capital markets. I am interested in how accounting information and regulations shape corporate operating decisions, such as promotion and pricing strategies. My work also examines the capital market consequences of disclosure, focusing on how market participants, including retail investors, process and trade on financial information.</p>
         <p>I earned a B.B.A. in Management and Finance with High Distinction from the University of Toronto and an M.A. in Quantitative Methods in the Social Sciences from Columbia University.</p>
       </div>
       <div class="reach">
-        <span><span class="mail">ztzeng [at] smu.edu.sg</span><button type="button" class="copy" id="copy">Copy email</button></span>
+        <span class="mail">ztzeng[at]smu.edu.sg</span>
         <span class="sep" aria-hidden="true"></span>
         <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4651130">SSRN</a>
         <a href="https://scholar.google.com/citations?user=oEyYY4kAAAAJ&amp;hl=en">Google Scholar</a>
         <a href="https://www.linkedin.com/in/zitong-zeng-57054316a/">LinkedIn</a>
-      </div>
-      <div class="more">
-        <a href="research.html">Research: 1 publication, 4 working papers</a>
-        <a href="teaching.html">Teaching</a>
       </div>
     </div>
   </div>
 </main>
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Zitong Zeng · School of Accountancy, Singapore Management University</span>
-    <span>ztzeng [at] smu.edu.sg</span>
+    <span>© <span id="yr">2026</span> Zitong Zeng</span>
   </div>
 </footer>
 <script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
-<script>
-{
-const b=document.getElementById("copy");
-b.addEventListener("click",async()=>{
-  try{await navigator.clipboard.writeText("ztzeng"+"@"+"smu.edu.sg");b.textContent="Copied"}
-  catch(e){b.textContent="ztzeng@smu.edu.sg"}
-  setTimeout(()=>{b.textContent="Copy email"},2500);
-});
-}
-</script>
 <div style="display:none"><script id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=qXE4bf2IChpJXTSrSTTzp6vLACHuhOvcevqNuyqIkC4"></script></div>
 </body>
 </html>

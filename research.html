@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Research · Zitong Zeng</title>
-  <meta name="claude:search" content="The research page of an academic accounting website: a numbered list of a published article and working papers, each with coauthor links, journal or status, keyword tags, media features and an expandable list of conference presentations. Quiet editorial look on a warm paper-white ground. Also known as a publications list.">
+  <meta name="claude:search" content="The research page of an academic accounting website: a numbered list of a published article and working papers, each with coauthors, journal or status, media coverage and conference presentations. Quiet editorial look on a warm paper-white ground. Also known as a publications list.">
   <meta name="description" content="Publications and working papers by Zitong Zeng on financial reporting, disclosure and their real effects.">
   <meta name="theme-color" content="#fffcf7">
 
@@ -54,69 +54,52 @@
 <main id="main" class="page">
   <div class="wrap">
     <h1>Research</h1>
-    <p class="sub" style="margin-top:8px">Financial reporting, disclosure and their real effects on product and capital markets.</p>
-    <h3 class="group">Publications</h3>
+    <h2 class="group" id="published-papers">Published papers</h2>
     <ol class="papers" id="pubs"></ol>
-    <h3 class="group">Working papers</h3>
+    <h2 class="group" id="working-papers">Working papers</h2>
     <ol class="papers" id="wps"></ol>
   </div>
 </main>
 <footer>
   <div class="wrap">
-    <span>© <span id="yr">2026</span> Zitong Zeng · School of Accountancy, Singapore Management University</span>
-    <span>ztzeng [at] smu.edu.sg</span>
+    <span>© <span id="yr">2026</span> Zitong Zeng</span>
   </div>
 </footer>
 <script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
 <script>
 {
-const A={
-  friedman:["Friedman, H.L.","https://sites.google.com/view/hfriedmanprof/about?authuser=0"],
-  huang:["Huang, K.","https://kyhuang.com/"],
-  wu:["Wu, K.",""],
-  zhou:["Zhou, Y.","http://www.yuqingzhou.com"],
-  lin:["Lin, P.","https://www.pengkailin.com/"],
-  wang:["Wang, R.","https://acrcwang.github.io/"]
-};
 const pubs=[
-  {t:"Retail Investor Trading and Market Reactions to Earnings Announcements",co:["friedman"],venue:"Review of Accounting Studies",
-   kw:["Retail investors","Earnings announcements","Stock returns","ERC","PEAD"],
-   links:[["Paper (PDF)","files/FZ_wp_20240311.pdf"]],
-   media:["When Individuals Concentrate in a Stock, Earnings Surprises Play Out Differently","Carla Fried, UCLA Anderson Review"],
-   pres:"19th London Business School Accounting Symposium; 2022 Conference on Financial Economics and Accounting; 2022 Hawaii Accounting Research Conference; 2022 FARS Midyear Meeting; 2021 Trans-Atlantic Doctoral Conference; and UC Berkeley"}
+  {t:"Retail Investor Trading and Market Reactions to Earnings Announcements",
+   by:'With <a href="https://sites.google.com/view/hfriedmanprof/about?authuser=0">H. L. Friedman</a>',
+   venue:"<i>Review of Accounting Studies</i>",
+   notes:["Featured in the UCLA Anderson Review: “When Individuals Concentrate in a Stock, Earnings Surprises Play Out Differently”"],
+   pres:"19th London Business School Accounting Symposium, 2022 Conference on Financial Economics and Accounting, 2022 Hawaii Accounting Research Conference, 2022 FARS Midyear Meeting, 2021 Trans-Atlantic Doctoral Conference, UC Berkeley",
+   links:[["PDF","files/FZ_wp_20240311.pdf"]]}
 ];
 const wps=[
-  {t:"From FASB to Retail Shelves: ASC 606, Promotions, and Prices",co:[],status:"Job market paper",
-   kw:["Accounting standards","Retail pricing","Revenue recognition","Vertical contracting","Real effects"],
-   media:["How an Accounting Change Hit Store Prices","Dee Gill, UCLA Anderson Review"],
-   pres:"FASB, UCLA Anderson, HKUST, NUS, NYU Stern, SMU, USC Marshall; 36th Annual WashU Olin Accounting Research Conference; 2024 Conference in Financial Economics and Accounting; 2024 Emerging Scholars Conference; and 2025 FARS Midyear Meeting"},
-  {t:"The Causal Effect of Earnings Guidance on Uncertainty",co:["friedman","huang","wu"],
-   kw:["Management guidance","Earnings announcements","Stock returns","ERC"],
-   pres:"SUSTech; Shanghai University of Finance and Economics; 2024 CUHK-Shenzhen Forum of Asian Accounting Scholars; 2024 AAA/Deloitte Foundation/J. Michael Cook Doctoral Consortium; 2024 Conference in Financial Economics and Accounting; New Institutional Accounting Conference at Tsinghua University; 2025 FARS Midyear Meeting; 2025 EAA Annual Congress; HEC Paris Financial Accounting Annual Conference (scheduled); University of Miami (scheduled)"},
-  {t:"Beyond the Scandal: Financial Misconduct and Improvements in Product Quality",co:["zhou"],
-   kw:["Financial misconduct","Product strategy","Consumer satisfaction","Repair reputation"],
-   pres:"2023 CUHK Annual Conference; UCLA Anderson; NUS; UC Irvine; 2024 Hawaii Accounting Research Conference"},
-  {t:"Stock Price Information and Employee Career Decisions",co:["lin","wang"],
-   kw:["Stock prices","Retail investors","Employee turnover","Price informativeness","Labor market outcomes"],
-   pres:"THU; PKU; Renmin University; 2026 Tri-Uni Accounting Research Conference"}
+  {t:"From FASB to Retail Shelves: ASC 606, Promotions, and Prices",by:"Sole-authored",venue:"Job market paper",
+   notes:["Featured in the UCLA Anderson Review: “How an Accounting Change Hit Store Prices”"],
+   pres:"FASB, UCLA Anderson, HKUST, NUS, NYU Stern, SMU, USC Marshall, 36th Annual WashU Olin Accounting Research Conference, 2024 Conference in Financial Economics and Accounting, 2024 Emerging Scholars Conference, 2025 FARS Midyear Meeting"},
+  {t:"The Causal Effect of Earnings Guidance on Uncertainty",
+   by:'With <a href="https://sites.google.com/view/hfriedmanprof/about?authuser=0">H. L. Friedman</a>, <a href="https://kyhuang.com/">K. Huang</a>, and K. Wu',
+   pres:"SUSTech, Shanghai University of Finance and Economics, 2024 CUHK-Shenzhen Forum of Asian Accounting Scholars, 2024 AAA/Deloitte Foundation/J. Michael Cook Doctoral Consortium, 2024 Conference in Financial Economics and Accounting, New Institutional Accounting Conference at Tsinghua University, 2025 FARS Midyear Meeting, 2025 EAA Annual Congress, HEC Paris Financial Accounting Annual Conference (scheduled), University of Miami (scheduled)"},
+  {t:"Beyond the Scandal: Financial Misconduct and Improvements in Product Quality",
+   by:'With <a href="http://www.yuqingzhou.com">Y. Zhou</a>',
+   pres:"2023 CUHK Annual Conference, UCLA Anderson, NUS, UC Irvine, 2024 Hawaii Accounting Research Conference"},
+  {t:"Stock Price Information and Employee Career Decisions",
+   by:'With <a href="https://www.pengkailin.com/">P. Lin</a> and <a href="https://acrcwang.github.io/">R. Wang</a>',
+   pres:"Tsinghua University, Peking University, Renmin University, 2026 Tri-Uni Accounting Research Conference"}
 ];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const who=k=>{const [n,u]=A[k];return u?`<a href="${esc(u)}">${esc(n)}</a>`:esc(n)};
-const coauth=c=>{if(!c.length)return"";const n=c.map(who);const s=n.length<3?n.join(" and "):n.slice(0,-1).join(", ")+", and "+n[n.length-1];return`<p class="by">with ${s}</p>`};
-const count=s=>s.split(";").length;
-const card=p=>`<li class="paper"><div>
-  <p class="pt">${esc(p.t)}</p>
-  ${coauth(p.co)}
-  ${p.venue||p.status?`<p class="venue">${p.venue?`<i>${esc(p.venue)}</i>`:""}${p.status?`<span class="status">${esc(p.status)}</span>`:""}</p>`:""}
-  <ul class="kw" aria-label="Keywords">${p.kw.map(k=>`<li>${esc(k)}</li>`).join("")}</ul>
-  ${p.media?`<p class="media"><b>Featured in</b> “${esc(p.media[0])},” ${esc(p.media[1])}</p>`:""}
-  ${p.links?`<div class="plinks">${p.links.map(l=>`<a href="${esc(l[1])}">${esc(l[0])}</a>`).join("")}</div>`:""}
-  <details><summary>Presentations (${count(p.pres)})</summary><p>${esc(p.pres)}</p></details>
-</div></li>`;
+const card=p=>`<li class="paper">
+  <p class="pt">${p.t}</p>
+  <p class="by">${p.by}</p>
+  ${p.venue?`<p class="venue">${p.venue}</p>`:""}
+  ${(p.notes||[]).map(n=>`<p class="note">${n}</p>`).join("")}
+  <p class="note">Presented at: ${p.pres}</p>
+  ${p.links?`<p class="plinks">${p.links.map(l=>`<a href="${l[1]}">${l[0]} ↗</a>`).join("")}</p>`:""}
+</li>`;
 document.getElementById("pubs").innerHTML=pubs.map(card).join("");
-const w=document.getElementById("wps");
-w.innerHTML=wps.map(card).join("");
-w.style.counterReset="p "+pubs.length;
+document.getElementById("wps").innerHTML=wps.map(card).join("");
 }
 </script>
 <div style="display:none"><script id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=qXE4bf2IChpJXTSrSTTzp6vLACHuhOvcevqNuyqIkC4"></script></div>
