@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Zitong Zeng</title>
-  <meta name="claude:search" content="A one-page academic website for an assistant professor of accounting, with a portrait, a short biography, published and working papers with coauthors, keywords and presentations, teaching, and contact links. It has a quiet editorial look: warm paper-white ground, a serif name and paper titles, fine rules and a single blue accent. Also known as a faculty homepage or personal academic site.">
+  <meta name="claude:search" content="The home page of an academic website for an assistant professor of accounting: a portrait, a short biography, email and profile links, and links to the research and teaching pages. Quiet editorial look on a warm paper-white ground with a single blue accent. Also known as a faculty homepage.">
   <meta name="description" content="Zitong Zeng, Assistant Professor of Accounting at Singapore Management University. Research on the real effects of financial reporting and disclosure.">
   <meta name="theme-color" content="#fffcf7">
 
@@ -34,219 +34,56 @@
   <link rel="shortcut icon" href="files/favicon_package/favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="files/favicon_package/apple-touch-icon.png">
   <link rel="manifest" href="files/favicon_package/site.webmanifest">
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
-<style>
-/* VOICE formal, quiet and scholarly, like a well-set journal page
-   IDEA the first page of an accounting journal article: masthead, author block, then a numbered list of papers
-   PICTURE the portrait, large and calm beside the name and bio
-   COLOUR warm paper white, near-black ink, one deep blue for links, a pale warm grey for rules and tags
-   TYPE Newsreader for the name and paper titles, Inter for text and details
-   LAYOUT laptop: portrait left, name and bio right, papers below in one reading column; phone: name, portrait, bio, papers */
-:root{color-scheme:light dark;--bg:light-dark(#fffcf7,#131416);--ink:light-dark(#1b1b1b,#ecebe7);--mute:light-dark(#5d5a55,#a7a49d);--blue:light-dark(#1a4f8b,#8cb8ec);--rule:light-dark(#e6e0d6,#2b2d31);--chip:light-dark(#f3eee6,#1d1f23)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:80px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Newsreader,Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.015em;line-height:1.1;margin:0;text-wrap:balance}
-a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px}
-img{max-width:100%;display:block}
-.wrap{max-width:1040px;margin:0 auto;padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
-.skip{position:absolute;left:-999px}
-.skip:focus{left:12px;top:12px;background:var(--bg);padding:8px 12px;z-index:9}
-header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
-header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding-block:14px}
-.mark{font-family:Newsreader,Georgia,serif;font-size:22px;font-weight:600;color:var(--ink);text-decoration:none}
-nav{display:flex;flex-wrap:wrap;gap:2px 22px}
-nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500;padding:8px 0}
-nav a:hover{color:var(--blue)}
-.hero{padding-block:clamp(40px,7vw,88px) clamp(32px,5vw,56px);border-bottom:1px solid var(--rule)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
-.photo{aspect-ratio:1/1;width:100%;object-fit:cover;border-radius:4px;background:var(--chip)}
-h1{font-size:clamp(42px,6vw,60px);font-weight:500}
-.role{font-size:18px;margin:12px 0 22px;color:var(--mute)}
-.role b{color:var(--ink);font-weight:600}
-.bio p{margin:0 0 14px;max-width:64ch}
-.reach{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:22px;font-size:15.5px}
-.reach .mail{font-weight:600;color:var(--ink)}
-.copy{font:500 13px Inter,system-ui,sans-serif;color:var(--ink);background:var(--chip);border:1px solid var(--rule);border-radius:3px;padding:6px 10px;min-height:34px;cursor:pointer;margin-left:6px}
-.reach .sep{width:1px;height:18px;background:var(--rule)}
-section{padding-block:clamp(40px,6vw,72px)}
-section+section{border-top:1px solid var(--rule)}
-h2{font-size:clamp(32px,4vw,40px);margin-bottom:8px}
-.sub{color:var(--mute);margin:0 0 28px;max-width:64ch}
-h3.group{font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;letter-spacing:0;color:var(--mute);margin:36px 0 0;padding-bottom:10px;border-bottom:1.5px solid var(--ink)}
-.papers{list-style:none;margin:0;padding:0;counter-reset:p}
-.paper{display:grid;grid-template-columns:44px minmax(0,1fr);gap:0 12px;padding:24px 0;border-bottom:1px solid var(--rule)}
-.paper::before{counter-increment:p;content:counter(p);font-family:Newsreader,Georgia,serif;font-size:22px;color:var(--mute);line-height:1.3}
-.pt{font-family:Newsreader,Georgia,serif;font-size:clamp(20px,2.4vw,23px);font-weight:500;line-height:1.3;margin:0}
-.by{margin:6px 0 0;color:var(--mute)}
-.by a{color:var(--mute)}
-.venue{margin:4px 0 0}
-.venue i{font-weight:500}
-.status{display:inline-block;font-size:13px;font-weight:600;color:var(--blue);border:1px solid currentColor;border-radius:3px;padding:1px 8px;margin-left:6px;white-space:nowrap;vertical-align:2px}
-.kw{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
-.kw li{font-size:13px;background:var(--chip);border-radius:3px;padding:2px 9px}
-.media{margin:12px 0 0;font-size:15px}
-.media b{font-weight:600}
-.plinks{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-size:15px;font-weight:500}
-details{margin-top:10px;font-size:15px}
-summary{cursor:pointer;color:var(--ink);font-weight:500;min-height:32px;display:flex;align-items:center;gap:6px;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::before{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
-details[open] summary::before{transform:rotate(45deg)}
-details p{margin:6px 0 0;color:var(--mute);max-width:72ch}
-.teach{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 48px}
-.teach h3{font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;color:var(--mute);letter-spacing:0;padding-bottom:10px;border-bottom:1.5px solid var(--ink);margin:0}
-.teach ul{list-style:none;margin:0;padding:0}
-.teach li{padding:14px 0;border-bottom:1px solid var(--rule)}
-.teach .code{font-weight:600;white-space:nowrap}
-.teach .lvl{color:var(--mute);font-size:14.5px}
-.teach .note{color:var(--mute);font-size:14.5px;margin:12px 0 0}
-footer{border-top:1px solid var(--rule);padding-block:28px 40px;font-size:14.5px;color:var(--mute)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
-footer a{color:var(--mute)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::before{transition:none}}
-@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,200px) minmax(0,1fr)}}
-@media(max-width:600px){.hero .wrap{display:flex;flex-direction:column;gap:20px}.intro{display:contents}.intro h1{order:1}.role{order:2;margin:-8px 0 0}.photo{order:3;max-width:240px}.bio{order:4}.reach{order:5;margin-top:0}.paper{grid-template-columns:30px minmax(0,1fr)}.paper::before{font-size:18px}nav{gap:2px 16px}}
-</style>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<a class="skip" href="#research">Skip to research</a>
-
+<a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap">
-    <a class="mark" href="#top">Zitong Zeng</a>
-    <nav aria-label="Sections">
-      <a href="#research">Research</a>
-      <a href="#teaching">Teaching</a>
-      <a href="#contact">Contact</a>
+    <a class="mark" href="index.html">Zitong Zeng</a>
+    <nav aria-label="Pages">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="research.html">Research</a>
+      <a href="teaching.html">Teaching</a>
     </nav>
   </div>
 </header>
-
-<main id="top">
-  <div class="hero">
-    <div class="wrap">
-      <img class="photo" src="files/headshot_640.jpg" width="640" height="640" alt="Portrait of Zitong Zeng">
-      <div class="intro">
-        <h1>Zitong Zeng</h1>
-        <p class="role"><b>Assistant Professor of Accounting</b><br>School of Accountancy, Singapore Management University</p>
-        <div class="bio">
-          <p>My research investigates the real effects of financial reporting and disclosure on the product and capital markets. I am interested in how accounting information and regulations shape corporate operating decisions, such as promotion and pricing strategies. My work also examines the capital market consequences of disclosure, focusing on how market participants, including retail investors, process and trade on financial information.</p>
-          <p>I earned a B.B.A. in Management and Finance with High Distinction from the University of Toronto and an M.A. in Quantitative Methods in the Social Sciences from Columbia University.</p>
-        </div>
-        <div class="reach" id="contact">
-          <span><span class="mail">ztzeng [at] smu.edu.sg</span><button type="button" class="copy" id="copy">Copy email</button></span>
-          <span class="sep" aria-hidden="true"></span>
-          <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4651130">SSRN</a>
-          <a href="https://scholar.google.com/citations?user=oEyYY4kAAAAJ&amp;hl=en">Google Scholar</a>
-          <a href="https://www.linkedin.com/in/zitong-zeng-57054316a/">LinkedIn</a>
-        </div>
+<main id="main" class="page">
+  <div class="wrap home">
+    <img class="photo" src="files/portrait_2026.jpg" width="720" height="899" alt="Zitong Zeng">
+    <div class="intro">
+      <h1>Zitong Zeng</h1>
+      <p class="role"><b>Assistant Professor of Accounting</b><br>School of Accountancy, Singapore Management University</p>
+      <div class="bio">
+        <p>My research investigates the real effects of financial reporting and disclosure on the product and capital markets. I am interested in how accounting information and regulations shape corporate operating decisions, such as promotion and pricing strategies. My work also examines the capital market consequences of disclosure, focusing on how market participants, including retail investors, process and trade on financial information.</p>
+        <p>I earned a B.B.A. in Management and Finance with High Distinction from the University of Toronto and an M.A. in Quantitative Methods in the Social Sciences from Columbia University.</p>
+      </div>
+      <div class="reach">
+        <span><span class="mail">ztzeng [at] smu.edu.sg</span><button type="button" class="copy" id="copy">Copy email</button></span>
+        <span class="sep" aria-hidden="true"></span>
+        <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4651130">SSRN</a>
+        <a href="https://scholar.google.com/citations?user=oEyYY4kAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/zitong-zeng-57054316a/">LinkedIn</a>
+      </div>
+      <div class="more">
+        <a href="research.html">Research: 1 publication, 4 working papers</a>
+        <a href="teaching.html">Teaching</a>
       </div>
     </div>
   </div>
-
-  <section id="research">
-    <div class="wrap">
-      <h2>Research</h2>
-      <p class="sub">Financial reporting, disclosure and their real effects on product and capital markets.</p>
-
-      <h3 class="group" id="published">Publications</h3>
-      <ol class="papers" id="pubs"></ol>
-
-      <h3 class="group" id="working">Working papers</h3>
-      <ol class="papers" id="wps"></ol>
-    </div>
-  </section>
-
-  <section id="teaching">
-    <div class="wrap">
-      <h2>Teaching</h2>
-      <p class="sub">Courses taught at Singapore Management University and, as a teaching assistant, at UCLA Anderson.</p>
-      <div class="teach">
-        <div>
-          <h3>Singapore Management University, instructor</h3>
-          <ul>
-            <li><span class="code">ACCT 332</span> Accounting Thought and Governance <span class="lvl">(Undergraduate)</span></li>
-          </ul>
-        </div>
-        <div>
-          <h3>UCLA Anderson, teaching assistant</h3>
-          <ul>
-            <li><span class="code">MGMTFE 403</span> Financial Accounting <span class="lvl">(MBA)</span></li>
-            <li><span class="code">MGMT 222 / MGMTEX 439</span> Corporate Decision Making and Incentives <span class="lvl">(MBA, EMBA)</span></li>
-            <li><span class="code">MGMT 264</span> Market Research <span class="lvl">(MBA)</span></li>
-            <li><span class="code">MGMTEX 439</span> Tools and Analysis for Business Strategy <span class="lvl">(EMBA)</span></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
 </main>
-
 <footer>
   <div class="wrap">
     <span>© <span id="yr">2026</span> Zitong Zeng · School of Accountancy, Singapore Management University</span>
-    <a href="#top">Back to top</a>
+    <span>ztzeng [at] smu.edu.sg</span>
   </div>
 </footer>
-
+<script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
 <script>
 {
-const A={
-  friedman:["Friedman, H.L.","https://sites.google.com/view/hfriedmanprof/about?authuser=0"],
-  huang:["Huang, K.","https://kyhuang.com/"],
-  wu:["Wu, K.",""],
-  zhou:["Zhou, Y.","http://www.yuqingzhou.com"],
-  lin:["Lin, P.","https://www.pengkailin.com/"],
-  wang:["Wang, R.","https://acrcwang.github.io/"]
-};
-const pubs=[
-  {t:"Retail Investor Trading and Market Reactions to Earnings Announcements",co:["friedman"],venue:"Review of Accounting Studies",status:"Forthcoming",
-   kw:["Retail investors","Earnings announcements","Stock returns","ERC","PEAD"],
-   links:[["Working paper (PDF)","files/FZ_wp_20240311.pdf"]],
-   media:["When Individuals Concentrate in a Stock, Earnings Surprises Play Out Differently","Carla Fried, UCLA Anderson Review"],
-   pres:"19th London Business School Accounting Symposium; 2022 Conference on Financial Economics and Accounting; 2022 Hawaii Accounting Research Conference; 2022 FARS Midyear Meeting; 2021 Trans-Atlantic Doctoral Conference; and UC Berkeley"}
-];
-const wps=[
-  {t:"From FASB to Retail Shelves: ASC 606, Promotions, and Prices",co:[],status:"Job market paper",
-   kw:["Accounting standards","Retail pricing","Revenue recognition","Vertical contracting","Real effects"],
-   media:["How an Accounting Change Hit Store Prices","Dee Gill, UCLA Anderson Review"],
-   pres:"FASB, UCLA Anderson, HKUST, NUS, NYU Stern, SMU, USC Marshall; 36th Annual WashU Olin Accounting Research Conference; 2024 Conference in Financial Economics and Accounting; 2024 Emerging Scholars Conference; and 2025 FARS Midyear Meeting"},
-  {t:"The Causal Effect of Earnings Guidance on Uncertainty",co:["friedman","huang","wu"],
-   kw:["Management guidance","Earnings announcements","Stock returns","ERC"],
-   pres:"SUSTech; Shanghai University of Finance and Economics; 2024 CUHK-Shenzhen Forum of Asian Accounting Scholars; 2024 AAA/Deloitte Foundation/J. Michael Cook Doctoral Consortium; 2024 Conference in Financial Economics and Accounting; New Institutional Accounting Conference at Tsinghua University; 2025 FARS Midyear Meeting; 2025 EAA Annual Congress; HEC Paris Financial Accounting Annual Conference (scheduled); University of Miami (scheduled)"},
-  {t:"Beyond the Scandal: Financial Misconduct and Improvements in Product Quality",co:["zhou"],
-   kw:["Financial misconduct","Product strategy","Consumer satisfaction","Repair reputation"],
-   pres:"2023 CUHK Annual Conference; UCLA Anderson; NUS; UC Irvine; 2024 Hawaii Accounting Research Conference"},
-  {t:"Stock Price Information and Employee Career Decisions",co:["lin","wang"],
-   kw:["Stock prices","Retail investors","Employee turnover","Price informativeness","Labor market outcomes"],
-   pres:"THU; PKU; Renmin University; 2026 Tri-Uni Accounting Research Conference"}
-];
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const who=k=>{const [n,u]=A[k];return u?`<a href="${esc(u)}">${esc(n)}</a>`:esc(n)};
-const coauth=c=>{if(!c.length)return"";const n=c.map(who);const s=n.length<3?n.join(" and "):n.slice(0,-1).join(", ")+", and "+n[n.length-1];return`<p class="by">with ${s}</p>`};
-const count=s=>s.split(";").length;
-const card=p=>`<li class="paper"><div>
-  <p class="pt">${esc(p.t)}</p>
-  ${coauth(p.co)}
-  ${p.venue||p.status?`<p class="venue">${p.venue?`<i>${esc(p.venue)}</i>`:""}${p.status?`<span class="status">${esc(p.status)}</span>`:""}</p>`:""}
-  <ul class="kw" aria-label="Keywords">${p.kw.map(k=>`<li>${esc(k)}</li>`).join("")}</ul>
-  ${p.media?`<p class="media"><b>Featured in</b> “${esc(p.media[0])},” ${esc(p.media[1])}</p>`:""}
-  ${p.links?`<div class="plinks">${p.links.map(l=>`<a href="${esc(l[1])}">${esc(l[0])}</a>`).join("")}</div>`:""}
-  <details><summary>Presentations (${count(p.pres)})</summary><p>${esc(p.pres)}</p></details>
-</div></li>`;
-document.getElementById("pubs").innerHTML=pubs.map(card).join("");
-const w=document.getElementById("wps");
-w.innerHTML=wps.map(card).join("");
-w.style.counterReset="p "+pubs.length;
-document.getElementById("yr").textContent=new Date().getFullYear();
 const b=document.getElementById("copy");
 b.addEventListener("click",async()=>{
   try{await navigator.clipboard.writeText("ztzeng"+"@"+"smu.edu.sg");b.textContent="Copied"}
